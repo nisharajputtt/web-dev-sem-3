@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Records Management</h1>
+        <p class="subtitle">Assignment 5 - REST API Simulation</p>
+
+        <section class="card">
+            <h2 id="formTitle">Add New Student</h2>
+
+            <form id="studentForm">
+                <input type="hidden" id="studentId">
+
+                <input type="text" id="name"
+                    placeholder="Student Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <input type="number" id="age"
+                    placeholder="Age (Minimum 18)" min="18" required>
+
+                <input type="text" id="course"
+                    placeholder="Course" required>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+                <button type="button" id="clearBtn" class="secondary">
+                    Clear
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="card">
+            <h2>Student Records</h2>
+
+            <div class="filters">
+                <input type="number" id="minAge"
+                    placeholder="Minimum age">
+
+                <button type="button" id="filterBtn">
+                    Filter
+                </button>
+
+                <button type="button" id="showAllBtn" class="secondary">
+                    Show All
+                </button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Age</th>
+                            <th>Course</th>
+                            <th>Enrollment Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>API Response Simulator</h2>
+
+            <select id="method">
+                <option>GET</option>
+                <option>POST</option>
+                <option>PUT</option>
+                <option>DELETE</option>
+            </select>
+
+            <select id="route">
+                <option value="/students">/students</option>
+                <option value="/students/:id">/students/:id</option>
+            </select>
+
+            <input type="text" id="routeId"
+                placeholder="Enter Student ID">
+
+            <button type="button" id="sendBtn">
+                Send Request
+            </button>
+
+            <pre id="output">API response will appear here...</pre>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
