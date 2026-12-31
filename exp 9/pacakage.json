@@ -1,0 +1,10 @@
+{
+  "status": 201,
+  "message": "Student added successfully",
+  "data": {
+    "id": 4,
+    "name": "Nisha",
+    "age": 20,
+    "course": "CSE"
+  }
+}
