@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Railway Ticket Booking System</h1>
+    <p>Assignment 4 - GraphQL API Simulation</p>
+
+    <div class="card">
+        <h2>Available Trains</h2>
+        <div id="trainList"></div>
+    </div>
+
+    <div class="card">
+        <h2>Book Ticket</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name"
+                placeholder="Passenger Name" required>
+
+            <input type="number" id="age"
+                placeholder="Passenger Age" min="1" required>
+
+            <select id="train"></select>
+
+            <select id="seatClass">
+                <option value="SLEEPER">SLEEPER</option>
+                <option value="AC_3">AC_3</option>
+                <option value="AC_2">AC_2</option>
+            </select>
+
+            <button type="submit">Book Ticket</button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <div class="card">
+        <h2>Booking Details</h2>
+
+        <input type="text" id="pnr"
+            placeholder="Enter PNR Number">
+
+        <button onclick="findBooking()">Find Booking</button>
+        <button onclick="cancelBooking()" class="delete">
+            Cancel Ticket
+        </button>
+
+        <pre id="bookingResult">Booking details will appear here</pre>
+    </div>
+
+    <div class="card">
+        <h2>Search Trains</h2>
+
+        <input type="text" id="source" placeholder="Source">
+
+        <input type="text" id="destination"
+            placeholder="Destination">
+
+        <button onclick="searchTrains()">Search</button>
+
+        <pre id="searchResult"></pre>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
