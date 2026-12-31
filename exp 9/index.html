@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student REST API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student REST API Simulation</h1>
+
+        <h2>Add Student</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="number" id="age" placeholder="Enter Age">
+        <input type="text" id="course" placeholder="Enter Course">
+
+        <button onclick="addStudent()">POST - Add Student</button>
+
+        <h2>API Operations</h2>
+
+        <button onclick="getStudents()">GET - All Students</button>
+        <button onclick="getStudentById()">GET - Student By ID</button>
+        <button onclick="updateStudent()">PUT - Update Student</button>
+        <button onclick="deleteStudent()">DELETE - Student</button>
+
+        <input type="number" id="studentId" placeholder="Enter Student ID">
+
+        <h2>API Response</h2>
+        <pre id="output"></pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
