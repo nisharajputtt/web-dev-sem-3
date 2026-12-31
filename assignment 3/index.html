@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static File Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Static File & Custom Header Server</h1>
+        <p>Assignment 3 - HTTP Server Simulation</p>
+
+        <div class="card">
+            <h2>Test HTTP Routes</h2>
+
+            <select id="method">
+                <option>GET</option>
+                <option>POST</option>
+                <option>PUT</option>
+                <option>DELETE</option>
+            </select>
+
+            <input type="text" id="route" value="/" placeholder="Enter route">
+
+            <button onclick="sendRequest()">Send Request</button>
+        </div>
+
+        <div class="card">
+            <h2>HTTP Response</h2>
+            <h3>Status Code</h3>
+            <p id="status">Waiting for request...</p>
+
+            <h3>Response Headers</h3>
+            <pre id="headers">Headers will appear here</pre>
+
+            <h3>Response Body</h3>
+            <pre id="response">Response will appear here</pre>
+        </div>
+
+        <div class="card">
+            <h2>Available Routes</h2>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Route</th>
+                    <th>Operation</th>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/</td>
+                    <td>Greeting message</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/about</td>
+                    <td>HTML page</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/info</td>
+                    <td>Server information</td>
+                </tr>
+                <tr>
+                    <td>ANY</td>
+                    <td>Unknown route</td>
+                    <td>404 Not Found</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
